@@ -1,0 +1,11 @@
+# Format: Player|Character|Image filename|Weight|Nickname
+
+Max|Kirby|kirby.png|3|Ghoby
+Max|Yoshi|yoshi.png|3|Floshi
+Max|Link|link.png|3|Lank
+Max|Bowser|bowser.png|3|Blowser
+Max|Mii Brawler|mii_brawler.png|3|Just a Dude
+
+Player 2|Kirby|kirby.png|5|The Main
+Player 2|Donkey Kong|donkey_kong.png|2|Big Monkey
+Player 2|Link|link.png|3|Pika
