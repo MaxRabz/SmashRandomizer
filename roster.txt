@@ -1,11 +1,9 @@
 # Format: Player|Character|Image filename|Weight|Nickname
 
-Max|Kirby|kirby.png|3|Ghoby
-Max|Yoshi|yoshi.png|3|Floshi
-Max|Link|link.png|3|Lank
-Max|Bowser|bowser.png|3|Blowser
-Max|Mii Brawler|mii_brawler.png|3|Just a Dude
+Player 1|Kirby|kirby.png|5|Pink Puffball
+Player 1|Yoshi|yoshi.png|2|Green Dinosaur
+Player 1|Link|link.png|3|Hero of Hyrule
 
-Player 2|Kirby|kirby.png|5|The Main
+Player 2|Mario|mario.png|5|The Main
 Player 2|Donkey Kong|donkey_kong.png|2|Big Monkey
-Player 2|Link|link.png|3|Pika
+Player 2|Pikachu|pikachu.png|3|Pika
