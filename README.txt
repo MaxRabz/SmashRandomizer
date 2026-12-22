@@ -14,7 +14,6 @@ REQUIREMENTS
 OPEN AND RUN IN VS CODE
 1. Extract this whole folder somewhere convenient.
 2. In VS Code, choose File > Open Folder and select the SmashRandomizerStarter folder.
-3. Put character PNG files inside the assets folder (instructions below).
 4. Edit roster.txt to add your players and characters.
 5. Open SmashRandomizer.java.
 6. Click the Run button above the main method, or use the Java Run command in VS Code.
@@ -34,12 +33,6 @@ Player 2|Pikachu|pikachu.png|3|Pika
 - Do not put the | character inside a field.
 - Image filenames must match the PNG files in assets exactly.
 
-ADDING CHARACTER IMAGES
-1. Find or prepare a PNG image for each character.
-2. Copy the PNG into the assets folder.
-3. Use its exact filename in the third field of the roster.txt line.
-4. Transparent-background PNGs generally look best.
-
 For example, if roster.txt says:
 Player 1|Mario|mario.png|5|The Plumber
 then the image must be:
@@ -50,7 +43,7 @@ If an image is missing, the program still runs and shows a message on that playe
 WEIGHTS
 Weights are relative chances, not percentages. If a player has two entries with weights 1 and 3, the second entry is three times as likely to be selected.
 
-After editing roster.txt while the program is running, click RELOAD ROSTER.
+After editing roster.txt while the program is running, save the new file then click RELOAD ROSTER.
 
 NOTE
-Run the project from the SmashRandomizerStarter folder so Java can find roster.txt and assets using the relative paths in the program. This first version is intended to be run from VS Code. Packaging it as a Windows EXE can be done after the program is working the way you want.
+Run the project from the SmashRandomizerStarter folder so Java can find roster.txt and assets using the relative paths in the program.
